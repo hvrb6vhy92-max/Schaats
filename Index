@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <title>SchaatsenNL</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+  <h1>SchaatsenNL</h1>
+
+  <p>
+    SchaatsenNL toont alle schaatsbanen van Nederland overzichtelijk op één kaart.
+    Zo zie je in één oogopslag waar je kunt schaatsen.
+  </p>
+
+  <h2>Functionaliteit</h2>
+  <ul>
+    <li>Overzicht van schaatsbanen in Nederland</li>
+    <li>Weergave op een interactieve kaart</li>
+    <li>Geen account of registratie nodig</li>
+  </ul>
+
+  <p>
+    Deze pagina dient als marketingpagina voor de app SchaatsenNL.
+  </p>
+
+  <p>
+    <a href="https://hvrb6vhy92-max.github.io/schaatsennl-privacy/">
+      Privacy Policy
+    </a>
+  </p>
+</body>
+</html>
